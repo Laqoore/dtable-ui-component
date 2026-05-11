@@ -1,6 +1,6 @@
 .dtable-tooltip {
   position: absolute;
-  z-index: 1070;
+  z-index: 99999;
 }
 
 .dtable-tooltip .tooltip {
