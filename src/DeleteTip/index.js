@@ -3,6 +3,7 @@ import PropTypes from 'prop-types';
 import ClickOutside from '../ClickOutside';
 import ModalPortal from '../ModalPortal';
 import { getLocale } from '../lang';
+import { DtableCustomButton } from '../DtableCustomButton';
 
 import './index.css';
 
@@ -26,8 +27,12 @@ class DeleteTip extends React.Component {
           >
             <b className="mb-4">{deleteTip}</b>
             <div className="d-flex justify-content-end">
-              <button className="btn btn-secondary mr-2" onClick={toggle}>{getLocale('Cancel')}</button>
-              <button className="btn btn-primary" onClick={handleDelete}>{getLocale('Delete')}</button>
+              <DtableCustomButton variant="secondary" className="mr-2" onClick={toggle}>
+                {getLocale('Cancel')}
+              </DtableCustomButton>
+              <DtableCustomButton variant="primary" onClick={handleDelete}>
+                {getLocale('Delete')}
+              </DtableCustomButton>
             </div>
           </div>
         </ClickOutside>

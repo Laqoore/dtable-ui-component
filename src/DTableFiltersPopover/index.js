@@ -1,6 +1,5 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
-import { Button } from 'reactstrap';
 import { FILTER_CONJUNCTION_TYPE, getValidFilters } from 'dtable-utils';
 import CommonAddTool from '../DTableCommonAddTool';
 import { getDefaultFilter, getDefaultFilterGroup } from './utils';
@@ -8,6 +7,7 @@ import FiltersList from './widgets/filter-list';
 import DTablePopover from '../DTablePopover';
 import { SUPPORT_CONJUNCTIONS } from './constants';
 import { getLocale } from '../lang';
+import { DtableCustomButton } from '../DtableCustomButton';
 
 import './index.css';
 
@@ -148,8 +148,8 @@ class DTableFiltersPopover extends Component {
           }
           {this.isNeedSubmit &&
             <div className='filter-popover-footer'>
-              <Button disabled={readOnly} className='mr-2' onClick={this.onClosePopover}>{getLocale('Cancel')}</Button>
-              <Button disabled={this.state.isSubmitDisabled || readOnly} color="primary" onClick={this.onSubmitFilters}>{getLocale('Submit')}</Button>
+              <DtableCustomButton variant="secondary" disabled={readOnly} className='mr-2' onClick={this.onClosePopover}>{getLocale('Cancel')}</DtableCustomButton>
+              <DtableCustomButton disabled={this.state.isSubmitDisabled || readOnly} variant="primary" onClick={this.onSubmitFilters}>{getLocale('Submit')}</DtableCustomButton>
             </div>
           }
         </div>

@@ -1,0 +1,126 @@
+.dtable-icon-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  border: none !important;
+  background-color: transparent !important;
+  color: #666666 !important;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  outline: none;
+  border-radius: 4px;
+}
+
+.dtable-icon-btn:focus {
+  outline: none;
+  box-shadow: none !important;
+}
+
+.dtable-icon-btn__icon {
+  display: inline-block;
+  line-height: 1;
+  margin: 0;
+  font-weight: normal;
+}
+
+.dtable-icon-btn--16px {
+  min-width: 24px;
+  min-height: 24px;
+  width: 24px;
+  height: 24px;
+}
+
+.dtable-icon-btn--16px .dtable-icon-btn__icon {
+  font-size: 16px;
+}
+
+.dtable-icon-btn--14px {
+  min-width: 24px;
+  min-height: 24px;
+  width: 24px;
+  height: 24px;
+}
+
+.dtable-icon-btn--14px .dtable-icon-btn__icon {
+  font-size: 14px;
+}
+
+.dtable-icon-btn--12px {
+  min-width: 24px;
+  min-height: 24px;
+  width: 24px;
+  height: 24px;
+}
+
+.dtable-icon-btn--12px .dtable-icon-btn__icon {
+  font-size: 12px;
+}
+
+.dtable-icon-btn--32px {
+  min-width: 32px;
+  min-height: 32px;
+  width: 32px;
+  height: 32px;
+}
+
+.dtable-icon-btn--32px .dtable-icon-btn__icon {
+  font-size: 32px;
+}
+
+.dtable-icon-btn--solid {
+  background-color: transparent !important;
+}
+
+.dtable-icon-btn--solid:hover:not(:disabled) {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+.dtable-icon-btn--solid:active:not(:disabled) {
+  background-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ============ No Background Style ============ */
+
+.dtable-icon-btn--no-background:hover:not(:disabled) {
+  background-color: transparent !important;
+}
+
+.dtable-icon-btn--no-background:active:not(:disabled) {
+  background-color: transparent !important;
+}
+
+/* ============ Outlined Style ============ */
+
+.dtable-icon-btn--outlined {
+  min-width: 32px;
+  min-height: 32px;
+  width: 32px;
+  height: 32px;
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(0, 40, 100, 0.12) !important;
+  color: #666666 !important;
+}
+
+.dtable-icon-btn--outlined:hover:not(:disabled) {
+  min-width: 32px;
+  min-height: 32px;
+  width: 32px;
+  height: 32px;
+  background-color: rgba(0, 0, 0, 0.04) !important;
+  border-color: rgba(0, 40, 100, 0.12) !important;
+}
+
+.dtable-icon-btn--outlined:active:not(:disabled) {
+  min-width: 32px;
+  min-height: 32px;
+  width: 32px;
+  height: 32px;
+  background-color: rgba(0, 0, 0, 0.08) !important;
+  border-color: rgba(0, 40, 100, 0.12) !important;
+}
+
+.dtable-icon-btn:disabled {
+  opacity: 0.65 !important;
+  cursor: not-allowed !important;
+}

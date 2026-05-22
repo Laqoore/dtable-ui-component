@@ -8,6 +8,7 @@ import Loading from '../../Loading';
 import parseGeolocation from './parse-geolocation';
 import { KeyCodes } from '../../constants';
 import { getLocale } from '../../lang';
+import { DtableCustomButton } from '../../DtableCustomButton';
 
 const propTypes = {
   value: PropTypes.object,
@@ -238,12 +239,12 @@ class ProvinceCityEditor extends Component {
         ) : <Loading />}
         {this.state.errMessage && <Alert color="danger" className="mt-2">{this.state.errMessage}</Alert>}
         <DTableCustomFooter>
-          <Button onClick={this.props.onCancel} color='secondary'>
+          <DtableCustomButton onClick={this.props.onCancel} variant='secondary'>
             {getLocale('Cancel')}
-          </Button>
-          <Button onClick={this.onSubmit} color='primary' autoFocus>
+          </DtableCustomButton>
+          <DtableCustomButton onClick={this.onSubmit} variant='primary' autoFocus>
             {getLocale('Submit')}
-          </Button>
+          </DtableCustomButton>
         </DTableCustomFooter>
       </>
     );

@@ -3,7 +3,7 @@ import PropTypes from 'prop-types';
 import { ModalHeader } from 'reactstrap';
 import { getLocale } from '../../lang';
 import { isFunction } from '../../utils/utils';
-import IconButton from '../../IconButton';
+import DtableIconButton from '../../DtableIconButton';
 
 import './index.css';
 
@@ -22,9 +22,9 @@ const Header = ({ title, columns, row, onToggle, copyURL, children }) => {
       className="d-print-none dtable-ui-row-expand-header"
       close={(
         <div className="dtable-ui-row-expand-header-right-btns">
-          {copyURL && (<IconButton icon="url" onClick={() => copyURL()} aria-label={getLocale('Get_URL')} title={getLocale('Get_URL')} />)}
+          {copyURL && (<DtableIconButton symbol="dtable-icon-url" onClick={() => copyURL()} aria-label={getLocale('Get_URL')} tooltip={getLocale('Get_URL')} />)}
           {children}
-          <IconButton icon="x" onClick={onToggle} title={getLocale('Close_expanded_record')} aria-label={getLocale('Close_expanded_record')} />
+          <DtableIconButton symbol="dtable-icon-x" onClick={onToggle} tooltip={getLocale('Close_expanded_record')} aria-label={getLocale('Close_expanded_record')} />
         </div>
       )}
     >

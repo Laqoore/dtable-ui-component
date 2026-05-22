@@ -1,6 +1,6 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
-import { Button, Alert } from 'reactstrap';
+import { Alert } from 'reactstrap';
 import DTableCustomFooter from '../../DTableCustomFooter';
 import GeolocationSelectorList from './selector-list';
 import SelectorHeaderItem from './selector-header-item';
@@ -8,6 +8,7 @@ import { KeyCodes } from '../../constants';
 import Loading from '../../Loading';
 import parseGeolocation from './parse-geolocation';
 import { getLocale } from '../../lang';
+import { DtableCustomButton } from '../../DtableCustomButton';
 
 const propTypes = {
   isShowDetails: PropTypes.bool,
@@ -313,12 +314,12 @@ class LocationEditor extends Component {
         }
         {this.state.errMessage && <Alert color="danger" className="mt-2">{this.state.errMessage}</Alert>}
         <DTableCustomFooter>
-          <Button onClick={this.props.onCancel} color='secondary'>
+          <DtableCustomButton onClick={this.props.onCancel} variant='secondary'>
             {getLocale('Cancel')}
-          </Button>
-          <Button onClick={this.onSubmit} color='primary'>
+          </DtableCustomButton>
+          <DtableCustomButton onClick={this.onSubmit} variant='primary'>
             {getLocale('Submit')}
-          </Button>
+          </DtableCustomButton>
         </DTableCustomFooter>
       </>
     );

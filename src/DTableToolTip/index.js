@@ -59,7 +59,7 @@ const DTableToolTip = ({ target, placement = 'bottom', className, children, shor
 };
 
 DTableToolTip.propTypes = {
-  target: PropTypes.string.isRequired,
+  target: PropTypes.oneOfType([PropTypes.string, PropTypes.object, PropTypes.instanceOf(Element)]),
   placement: PropTypes.oneOf(['top', 'bottom', 'left', 'right']),
   className: PropTypes.string,
   children: PropTypes.node,

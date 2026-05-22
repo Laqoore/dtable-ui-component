@@ -1,10 +1,10 @@
 import React, { Fragment } from 'react';
-import { Button } from 'reactstrap';
 import PropTypes from 'prop-types';
 import FileUploader from '../../../FileUploader';
 import DTablePopover from '../../../DTablePopover';
 import Loading from '../../../Loading';
 import { getLocale } from '../../../lang';
+import { DtableCustomButton } from '../../../DtableCustomButton';
 
 import './index.css';
 
@@ -83,9 +83,9 @@ class Btns extends React.Component {
               {canUpdateParticipants && (<span className="dtable-ui-comment-collaborator-tip" onClick={this.onHandleCollaboratorTip}>@</span>)}
             </div>
             {isAdding ? (
-              <Button className="dtable-ui-comment-submit" color="primary" size="sm" disabled><Loading /></Button>
+              <DtableCustomButton className="dtable-ui-comment-submit" variant="primary" size="middle" disabled><Loading /></DtableCustomButton>
             ) : (
-              <Button className="dtable-ui-comment-submit" color="primary" size="sm" onClick={this.onSubmit} tabIndex={-1}>{getLocale('Submit')}</Button>
+              <DtableCustomButton className="dtable-ui-comment-submit" variant="primary" size="middle" onClick={this.onSubmit} tabIndex={-1}>{getLocale('Submit')}</DtableCustomButton>
             )}
           </div>
         </div>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>view</title>
+    <g id="ai" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-242.0219, -430)">
+            <g id="view" transform="translate(242.0219, 430)">
+                <g id="group" transform="translate(1, 1)">
+                    <rect id="path3" fill="currentColor" x="0" y="0" width="14" height="1.5"></rect>
+                    <rect id="path2" fill="none" fill-opacity="0" stroke="currentColor" stroke-width="1.5" x="0.75" y="5.2" width="12.5" height="4.1" rx="1"></rect>
+                    <rect id="path1" fill="currentColor" x="0" y="13" width="14" height="1.5"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

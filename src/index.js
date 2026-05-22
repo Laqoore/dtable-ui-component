@@ -139,3 +139,7 @@ export { default as MobileOperationSheet } from './MobileOperationSheet';
 export { default as MobileUpload } from './MobileUpload';
 export { default as MobileSelector } from './MobileSelector';
 export { default as MobileFullScreenPage } from './MobileFullScreenPage';
+
+// Button
+export { default as DtableIconButton } from './DtableIconButton';
+export { default as DtableCustomButton } from './DtableCustomButton';

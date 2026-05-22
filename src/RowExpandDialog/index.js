@@ -1,7 +1,7 @@
 import React, { forwardRef, useMemo, useImperativeHandle, useCallback, useEffect, useRef, useState } from 'react';
 import PropTypes from 'prop-types';
 import classnames from 'classnames';
-import { Modal, ModalFooter, Button } from 'reactstrap';
+import { Modal, ModalFooter } from 'reactstrap';
 import { CellType, NOT_SUPPORT_EDIT_COLUMN_TYPE_MAP } from 'dtable-utils';
 import toaster from '../toaster';
 import Loading from '../Loading';
@@ -9,6 +9,7 @@ import Header from './header';
 import Body from './body';
 import { getLocale } from '../lang';
 import { isCellValueChanged } from '../utils/cell-comparer';
+import { DtableCustomButton } from '../DtableCustomButton';
 
 import './index.css';
 
@@ -201,8 +202,8 @@ const RowExpandDialog = forwardRef(({
               </Body>
               {(!saveImmediately || isInsertingRow) && (
                 <ModalFooter>
-                  <Button onClick={toggle} color="secondary">{getLocale('Cancel')}</Button>
-                  <Button onClick={onSubmit} disabled={isSaving || !isChangedRef.current} color='primary'>{getLocale('Submit')}</Button>
+                  <DtableCustomButton onClick={toggle} variant="secondary">{getLocale('Cancel')}</DtableCustomButton>
+                  <DtableCustomButton onClick={onSubmit} disabled={isSaving || !isChangedRef.current} variant='primary'>{getLocale('Submit')}</DtableCustomButton>
                 </ModalFooter>
               )}
             </div>

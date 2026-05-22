@@ -11,7 +11,7 @@ const DTableIcon = ({ className, symbol, color, ariaHidden = false, getSvg }) =>
     if (ariaHidden) {
       customProps['aria-hidden'] = ariaHidden;
     }
-    return <i className={classnames(symbol, className, { 'dtable-font': !symbol.includes('dtable-font') })} style={{ color }} {...customProps}></i>;
+    return <i className={classnames(className, { 'dtable-font': !symbol.includes('dtable-font') }, symbol)} style={{ color }} {...customProps}></i>;
   }
 
   return (

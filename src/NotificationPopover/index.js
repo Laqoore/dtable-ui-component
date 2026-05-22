@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { Popover } from 'reactstrap';
-import IconButton from '../IconButton';
+import DtableIconButton from '../DtableIconButton';
 import { getLocale } from '../lang';
 
 import './index.css';
@@ -75,7 +75,12 @@ export default class NotificationPopover extends React.Component {
         <div className="notification-container" ref={ref => this.notificationContainerRef = ref}>
           <div className="notification-header">
             {headerText}
-            <IconButton icon="x" onClick={this.props.onNotificationListToggle} title={getLocale('Close')}/>
+            <DtableIconButton
+              symbol='dtable-icon-x'
+              tooltip={getLocale('Close')}
+              aria-label={getLocale('Close')}
+              onClick={this.props.onNotificationListToggle}
+            />
           </div>
           <div className="notification-body">
             {this.props.enableWeixin &&

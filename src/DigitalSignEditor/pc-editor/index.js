@@ -1,6 +1,5 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
-import { Button } from 'reactstrap';
 import DTableCustomFooter from '../../DTableCustomFooter';
 import SignatureBoard from '../signature-board';
 import DigitalService from '../service';
@@ -9,6 +8,7 @@ import { generateCurrentBaseImageUrl } from '../../utils/url';
 import toaster from '../../toaster';
 import { getLocale } from '../../lang';
 import { getErrorMsg } from '../../utils/utils';
+import { DtableCustomButton } from '../../DtableCustomButton';
 
 import './index.css';
 
@@ -134,12 +134,12 @@ class PCDigitalSignEditor extends Component {
           <SignatureBoard ref={ref => this.signatureBoard = ref} signImageUrl={signImageUrl} />
         </div>
         <DTableCustomFooter>
-          <Button onClick={this.props.onCommitCancel} color='secondary'>
+          <DtableCustomButton onClick={this.props.onCommitCancel} variant='secondary'>
             {getLocale('Cancel')}
-          </Button>
-          <Button onClick={this.saveSignature} color='primary' disabled={saving}>
+          </DtableCustomButton>
+          <DtableCustomButton onClick={this.saveSignature} variant='primary' disabled={saving}>
             {getLocale(saving ? 'Saving' : 'Save')}
-          </Button>
+          </DtableCustomButton>
         </DTableCustomFooter>
       </div>
     );

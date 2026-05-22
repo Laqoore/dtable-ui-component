@@ -1,0 +1,243 @@
+.dtable-custom-button {
+  display: inline-flex ;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px ;
+  min-height: 32px;
+  font-size: 14px;
+  font-weight: normal;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  outline: none;
+  font-family: inherit;
+  border: 1px solid transparent ;
+}
+
+.dtable-custom-button:focus {
+  outline: none;
+  box-shadow: none ;
+}
+
+.dtable-custom-button:active:focus {
+  box-shadow: none ;
+}
+
+.dtable-custom-button__text {
+  display: inline-block;
+}
+
+.dtable-custom-button__icon {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1;
+  margin: 0;
+}
+
+/* ============ Size Variants ============ */
+
+.dtable-custom-button--max {
+  min-height: 40px ;
+  padding: 0 16px ;
+  font-size: 14px;
+}
+
+.dtable-custom-button--max .dtable-custom-button__icon {
+  font-size: 14px;
+}
+
+.dtable-custom-button--large {
+  min-height: 38px ;
+  padding: 0 16px ;
+  font-size: 14px;
+}
+
+.dtable-custom-button--large .dtable-custom-button__icon {
+  font-size: 14px;
+}
+
+.dtable-custom-button--middle {
+  min-height: 32px ;
+  padding: 0 12px ;
+  font-size: 14px;
+}
+
+.dtable-custom-button--middle .dtable-custom-button__icon {
+  font-size: 14px;
+}
+
+.dtable-custom-button--small {
+  min-height: 26px ;
+  padding: 0 8px ;
+  font-size: 12px;
+  gap: 4px ;
+}
+
+.dtable-custom-button--small .dtable-custom-button__icon {
+  font-size: 12px;
+}
+
+/* ============ Color Variants - Primary ============ */
+
+.dtable-custom-button--primary {
+  background-color: #FF8000 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #FF8000 !important;
+}
+
+.dtable-custom-button--primary:hover:not(:disabled) {
+  background-color: #ED7109 !important;
+  border-color: #ED7109 !important;
+}
+
+.dtable-custom-button--primary:active:not(:disabled) {
+  background-color: #E16B09 !important;
+  border-color: #E16B09 !important;
+}
+
+/* ============ Color Variants - Default ============ */
+
+.dtable-custom-button--default {
+  background-color: #FFFFFF;
+  color: #ED7109 !important;
+  border: 1px solid #ED7109;
+}
+
+.dtable-custom-button--default:hover:not(:disabled) {
+  background-color: #ED7109 !important;
+  color: #FFFFFF !important;
+  border-color: #ED7109 !important;
+}
+
+.dtable-custom-button--default:active:not(:disabled) {
+  background-color: #E16B09 !important;
+  color: #FFFFFF !important;
+  border-color: #E16B09 !important;
+}
+
+/* ============ Color Variants - Secondary ============ */
+
+.dtable-custom-button--secondary {
+  background-color: #FFFFFF !important;
+  color: #212529 !important;
+  border: 1px solid rgba(0, 40, 100, 0.12) !important;
+}
+
+.dtable-custom-button--secondary:hover:not(:disabled) {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+  border-color: rgba(0, 40, 100, 0.12) !important;
+}
+
+.dtable-custom-button--secondary:active:not(:disabled) {
+  background-color: #E9E9E9 !important;
+  border-color: rgba(0, 40, 100, 0.12) !important;
+}
+
+/* ============ Color Variants - Secondary Filled ============ */
+
+.dtable-custom-button--secondary-filled {
+  background-color: #F5F5F5 !important;
+  color: #212529 !important;
+  border: none !important;
+}
+
+.dtable-custom-button--secondary-filled:hover:not(:disabled) {
+  background-color: #EBEBEB !important;
+}
+
+.dtable-custom-button--secondary-filled:active:not(:disabled) {
+  background-color: #DDDDDD !important;
+}
+
+/* ============ State: Disabled ============ */
+
+.dtable-custom-button:disabled {
+  opacity: 0.65 !important;
+  cursor: not-allowed !important;
+}
+
+/* ============ Block Mode ============ */
+
+.dtable-custom-button--block {
+  display: flex !important;
+  width: 100% !important;
+}
+
+/* ============ Inline Mode ============ */
+
+.dtable-custom-button--inline {
+  height: 32px;
+  display: inline-flex ;
+  padding: 0 8px;
+  font-size: 14px;
+  border-radius: 2px;
+  border: 1px solid rgba(0, 40, 100, 0.12) ;
+  background-color: #FFFFFF;
+  color: #212529;
+  gap: 4px;
+}
+
+.dtable-custom-button--inline:hover:not(:disabled) {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+.dtable-custom-button--inline:active:not(:disabled) {
+  background-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ============ With Icon ============ */
+
+.dtable-custom-button--with-icon {
+  gap: 8px;
+}
+
+/* Icon color adjustments for different variants(default,secondary,secondary-filled) */
+.dtable-custom-button--default.dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #ED7109 !important;
+}
+
+.dtable-custom-button--default:hover:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #FFFFFF !important;
+}
+
+.dtable-custom-button--default:active:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #FFFFFF !important;
+}
+
+.dtable-custom-button--default:disabled.dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #ED7109 !important;
+  opacity: 0.65;
+}
+
+.dtable-custom-button--secondary.dtable-custom-button--with-icon .dtable-custom-button__icon,
+.dtable-custom-button--secondary-filled.dtable-custom-button--with-icon .dtable-custom-button__icon,
+.dtable-custom-button--secondary:active:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon,
+.dtable-custom-button--secondary-filled:active:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon,
+.dtable-custom-button--secondary:hover:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon,
+.dtable-custom-button--secondary-filled:hover:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #666666 !important;
+}
+
+.secondary-filled-dtable,
+.secondary-filled-dtable .dtable-custom-button__text,
+.secondary-filled-dtable:hover:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon,
+.secondary-filled-dtable:active:not(:disabled).dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #ED7109 !important;
+}
+
+.secondary-filled-dtable:disabled.dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #ED7109 !important;
+  opacity: 0.65;
+}
+
+.dtable-custom-button--secondary:disabled.dtable-custom-button--with-icon .dtable-custom-button__icon,
+.dtable-custom-button--secondary-filled:disabled.dtable-custom-button--with-icon .dtable-custom-button__icon {
+  color: #666666 !important;
+  opacity: 0.65;
+}
+
+.dtable-custom-button--no-outline {
+  border: none;
+}

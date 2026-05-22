@@ -1,15 +1,18 @@
 import React from 'react';
 import { ModalHeader } from 'reactstrap';
-import IconButton from '../IconButton';
+import DtableIconButton from '../DtableIconButton';
 import { getLocale } from '../lang';
 
 import './index.css';
 
 const DTableModalHeader = ({ children, ...props }) => {
   const customCloseBtn = (
-    <button type="button" className="close dtable-modal-close" data-dismiss="modal" aria-label="Close" onClick={props.toggle}>
-      <IconButton icon="x" className="dtable-modal-close-inner" title={getLocale('Close')}/>
-    </button>
+    <DtableIconButton
+      symbol="dtable-icon-x"
+      tooltip={getLocale('Close')}
+      aria-label={getLocale('Close')}
+      onClick={props.toggle}
+    />
   );
   return (
     <ModalHeader {...props} close={customCloseBtn}>
