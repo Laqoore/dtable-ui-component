@@ -3,7 +3,7 @@ import PropTypes from 'prop-types';
 import ClickOutside from '../ClickOutside';
 import ModalPortal from '../ModalPortal';
 import { getLocale } from '../lang';
-import { DtableCustomButton } from '../DtableCustomButton';
+import DtableCustomButton from '../DtableCustomButton';
 
 import './index.css';
 

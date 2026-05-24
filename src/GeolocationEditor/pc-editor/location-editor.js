@@ -8,7 +8,7 @@ import { KeyCodes } from '../../constants';
 import Loading from '../../Loading';
 import parseGeolocation from './parse-geolocation';
 import { getLocale } from '../../lang';
-import { DtableCustomButton } from '../../DtableCustomButton';
+import DtableCustomButton from '../../DtableCustomButton';
 
 const propTypes = {
   isShowDetails: PropTypes.bool,

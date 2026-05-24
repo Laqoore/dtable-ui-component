@@ -4,7 +4,7 @@ import FileUploader from '../../../FileUploader';
 import DTablePopover from '../../../DTablePopover';
 import Loading from '../../../Loading';
 import { getLocale } from '../../../lang';
-import { DtableCustomButton } from '../../../DtableCustomButton';
+import DtableCustomButton from '../../../DtableCustomButton';
 
 import './index.css';
 

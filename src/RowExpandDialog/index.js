@@ -9,7 +9,7 @@ import Header from './header';
 import Body from './body';
 import { getLocale } from '../lang';
 import { isCellValueChanged } from '../utils/cell-comparer';
-import { DtableCustomButton } from '../DtableCustomButton';
+import DtableCustomButton from '../DtableCustomButton';
 
 import './index.css';
 

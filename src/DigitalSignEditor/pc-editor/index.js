@@ -8,7 +8,7 @@ import { generateCurrentBaseImageUrl } from '../../utils/url';
 import toaster from '../../toaster';
 import { getLocale } from '../../lang';
 import { getErrorMsg } from '../../utils/utils';
-import { DtableCustomButton } from '../../DtableCustomButton';
+import DtableCustomButton from '../../DtableCustomButton';
 
 import './index.css';
 

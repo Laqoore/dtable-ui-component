@@ -1,6 +1,6 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
-import { Button, Alert } from 'reactstrap';
+import { Alert } from 'reactstrap';
 import DTableCustomFooter from '../../DTableCustomFooter';
 import GeolocationSelectorList from './selector-list';
 import SelectorHeaderItem from './selector-header-item';
@@ -8,7 +8,7 @@ import Loading from '../../Loading';
 import parseGeolocation from './parse-geolocation';
 import { KeyCodes } from '../../constants';
 import { getLocale } from '../../lang';
-import { DtableCustomButton } from '../../DtableCustomButton';
+import DtableCustomButton from '../../DtableCustomButton';
 
 const propTypes = {
   value: PropTypes.object,

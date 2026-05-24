@@ -7,7 +7,7 @@ import FiltersList from './widgets/filter-list';
 import DTablePopover from '../DTablePopover';
 import { SUPPORT_CONJUNCTIONS } from './constants';
 import { getLocale } from '../lang';
-import { DtableCustomButton } from '../DtableCustomButton';
+import DtableCustomButton from '../DtableCustomButton';
 
 import './index.css';
 
