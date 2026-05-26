@@ -21,6 +21,7 @@
 
 .role-status-editor .dropdown-menu {
   max-width: 200px;
+  overflow-y: auto;
 }
 
 .role-status-editor .dropdown-menu .dropdown-item {
