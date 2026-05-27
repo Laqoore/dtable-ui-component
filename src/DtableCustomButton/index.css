@@ -239,5 +239,5 @@
 }
 
 .dtable-custom-button--no-outline {
-  border: none;
+  border: none !important;
 }
